@@ -1,0 +1,39 @@
+{
+  "name": "mcp-stepstone-jobs",
+  "displayName": "StepStone Jobs",
+  "version": "1.0.0",
+  "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-stepstone-jobs",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "stepstone",
+    "jobs",
+    "germany",
+    "dach",
+    "hiring",
+    "job-board",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stepstone",
+    "jobs",
+    "germany",
+    "dach",
+    "hiring",
+    "job-board",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "mcpServers": ".mcp.json"
+}

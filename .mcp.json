@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-stepstone-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-stepstone-jobs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

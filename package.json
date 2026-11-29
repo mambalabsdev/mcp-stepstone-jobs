@@ -1,0 +1,54 @@
+{
+  "name": "@mambalabsdev/mcp-stepstone-jobs",
+  "version": "1.0.0",
+  "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
+  "type": "module",
+  "bin": {
+    "mcp-stepstone-jobs": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stepstone",
+    "jobs",
+    "germany",
+    "dach",
+    "hiring",
+    "job-board",
+    "scraper",
+    "apify",
+    "mcp",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/stepstone-jobs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-stepstone-jobs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-stepstone-jobs"
+}

@@ -1,7 +1,7 @@
 {
   "manifest_version": "0.3",
   "name": "mcp-stepstone-jobs",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
   "author": {
     "name": "Mamba Labs"

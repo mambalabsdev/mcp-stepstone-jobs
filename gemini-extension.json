@@ -1,0 +1,25 @@
+{
+  "name": "mcp-stepstone-jobs",
+  "version": "1.0.3",
+  "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
+  "mcpServers": {
+    "mcp-stepstone-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-stepstone-jobs"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

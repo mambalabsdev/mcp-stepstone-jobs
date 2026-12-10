@@ -1,0 +1,51 @@
+{
+  "name": "mamba-stepstone-jobs",
+  "displayName": "StepStone Jobs",
+  "version": "1.0.3",
+  "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/stepstone-jobs",
+  "repository": "https://github.com/mambalabsdev/mcp-stepstone-jobs",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stepstone",
+    "jobs",
+    "germany",
+    "dach",
+    "hiring",
+    "job-board",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/stepstone-jobs",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-stepstone-jobs/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-stepstone-jobs": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-stepstone-jobs@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

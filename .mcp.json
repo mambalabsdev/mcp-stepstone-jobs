@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-stepstone-jobs"
+        "@mambalabsdev/mcp-stepstone-jobs@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

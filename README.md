@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs StepStone Jobs actor on Apify. StepStone job searches as rows.
 
+![StepStone Jobs output sample](docs/screenshots/stepstone-jobs.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)

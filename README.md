@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs StepStone Jobs actor on Apify. StepStone job se
 
 ## What it does
 
-Takes job keywords and optional cities and returns one row per StepStone job (up to 25 per search) with title, company, location, salary when shown, posted and expiry dates, and job link.
+Takes job keywords and optional cities and returns one row per StepStone job (up to 25 per search) with title, company, location, days online, salary when shown (also as a yearly amount), posted and expiry dates, and job link.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

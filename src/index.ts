@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Search StepStone jobs",
     description:
-      "Search StepStone in Germany, Austria, Belgium, or the Netherlands by keyword and optional city. Returns one row per job (up to 25 per search) with title, company, location, salary when shown, posted and expiry dates, job link, and snippet.",
+      "Search StepStone in Germany, Austria, Belgium, or the Netherlands by keyword and optional city. Returns one row per job (up to 25 per search) with title, company, location, days online, salary when shown (also as a yearly amount), posted and expiry dates, job link, and snippet.",
     annotations: {
       title: "Search StepStone jobs",
       readOnlyHint: true,

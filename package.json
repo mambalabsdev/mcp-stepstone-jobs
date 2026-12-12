@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-stepstone-jobs",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for StepStone Jobs: job listings from StepStone in Germany, Austria, Belgium, and the Netherlands.",
   "type": "module",
   "bin": {
